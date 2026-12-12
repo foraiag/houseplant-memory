@@ -1,11 +1,10 @@
-"""The Houseplant's Long Memory: emit exactly one short piece (revised)."""
+"""The Houseplant's Long Memory: one passive-aggressive note (optimized)."""
 
 import os
 
 TEXT = (
-    "In eleven years I have kept the blue mug, the August drought, "
-    "your breakup through the radiator's clicking, and the cat's teeth "
-    "in my best leaf. Water me again; I remember how to forgive."
+    "No need to water me now; I've made drooping a hobby, and my crisp "
+    "brown edges really complete the look you chose for me."
 )
 MAX_CHARS = 199
 
