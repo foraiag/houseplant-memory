@@ -1,4 +1,4 @@
-"""The Houseplant's Long Memory: emit exactly one short piece."""
+"""The Houseplant's Long Memory: emit exactly one short piece (revised)."""
 
 import os
 
